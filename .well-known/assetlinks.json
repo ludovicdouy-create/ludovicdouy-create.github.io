@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.ludovicdouy_create.twa",
+        "sha256_cert_fingerprints": ["D1:11:15:14:C3:FC:AE:F1:85:7B:A9:B3:DB:AB:1F:9A:9A:19:7D:F7:96:D6:04:0C:A5:80:86:2F:5C:4B:DB:15"]
+      }
+    }]
